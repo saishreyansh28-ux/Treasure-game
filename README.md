@@ -1,4 +1,4 @@
-Treasure-game
+#Treasure-game
 
 It is a basic python text-based game
 
